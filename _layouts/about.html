@@ -1,0 +1,20 @@
+---
+layout: default
+---
+<section class="about">
+  <div class="intro">
+    <img class="portrait" src="{{ site.portrait | relative_url }}" alt="Portrait of {{ site.name }}">
+    <div class="intro-text">
+      <h1>{{ site.name }}</h1>
+      <p class="position">{{ site.position }}</p>
+      <nav class="profile-links mono" aria-label="Profiles">
+        {%- for l in site.links %}
+        <a href="{% include url.html url=l.url %}">{{ l.label }}</a>
+        {%- endfor %}
+      </nav>
+    </div>
+  </div>
+  <div class="bio">
+    {{ content }}
+  </div>
+</section>

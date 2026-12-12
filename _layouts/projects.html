@@ -1,0 +1,30 @@
+---
+layout: default
+---
+<section class="projects">
+  <h1>{{ page.title }}</h1>
+  {{ content }}
+  {%- for p in site.data.projects %}
+  <article class="card">
+    <div class="thumb">
+      {%- if p.image %}
+      <img src="{% include url.html url=p.image %}" alt="" loading="lazy">
+      {%- endif %}
+    </div>
+    <div class="card-body">
+      <h2>{{ p.title }}</h2>
+      <p>{{ p.description }}</p>
+      {%- if p.tags or p.links %}
+      <div class="meta">
+        {%- for t in p.tags %}<span class="tag">{{ t }}</span>{% endfor %}
+        {%- if p.links %}
+        <span class="links mono">
+          {%- for l in p.links %}<a href="{% include url.html url=l.url %}">{{ l.label }}</a>{% unless forloop.last %} · {% endunless %}{% endfor -%}
+        </span>
+        {%- endif %}
+      </div>
+      {%- endif %}
+    </div>
+  </article>
+  {%- endfor %}
+</section>

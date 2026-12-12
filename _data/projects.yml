@@ -1,0 +1,42 @@
+# One entry per project, shown in this order on the Projects page.
+#
+# image:  path to a picture in assets/img/projects/. Any shape works;
+#         it is cropped to 4:3 automatically (from the centre).
+# tags:   optional list of short topic labels.
+# links:  optional list of label + url pairs.
+
+- title: "Project title one"
+  image: "/assets/img/projects/placeholder.svg"
+  description: >-
+    Two or three sentences on what the project asks, how you approach it,
+    and what came out of it so far.
+  tags: ["Topic"]
+  links:
+    - label: "Paper"
+      url: "#"
+    - label: "Code"
+      url: "#"
+    - label: "Demo"
+      url: "#"
+
+- title: "Project title two"
+  image: "/assets/img/projects/placeholder.svg"
+  description: >-
+    A short description of the second project. Keep each one to the same
+    length so the list reads evenly.
+  tags: ["Topic"]
+  links:
+    - label: "Paper"
+      url: "#"
+    - label: "Code"
+      url: "#"
+
+- title: "Project title three"
+  image: "/assets/img/projects/placeholder.svg"
+  description: >-
+    A short description of the third project, with a link to wherever
+    people can learn more.
+  tags: ["Topic"]
+  links:
+    - label: "Project page"
+      url: "#"

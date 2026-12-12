@@ -1,0 +1,1 @@
+{%- assign u = include.url | default: "#" -%}{%- assign first = u | slice: 0 -%}{%- if first == "/" -%}{{ u | relative_url }}{%- else -%}{{ u }}{%- endif -%}

@@ -1,0 +1,46 @@
+# ------------------------------------------------------------------
+#  Site settings — edit these first
+# ------------------------------------------------------------------
+
+name: "Your Name"
+position: "[Position], [Department], [University]"
+description: "Personal website of Your Name, researcher in [field]."
+
+# How your name is written in author lists. Every exact match in
+# _data/publications.yml is shown in bold. Add more spellings if needed.
+author_names:
+  - "Your Name"
+  - "Y. Name"
+
+# Profile links shown on the About page. Remove any you don't need.
+links:
+  - label: "Email"
+    url: "mailto:you@example.com"
+  - label: "Scholar"
+    url: "https://scholar.google.com/citations?user=XXXX"
+  - label: "GitHub"
+    url: "https://github.com/your-username"
+  - label: "CV"
+    url: "/files/cv.pdf"
+
+# Portrait shown on the About page. Put your photo in assets/img/ and
+# change this to e.g. "/assets/img/portrait.jpg". Any shape works; it is
+# cropped to a circle automatically.
+portrait: "/assets/img/portrait.svg"
+
+# ------------------------------------------------------------------
+#  Technical settings — usually no need to change
+# ------------------------------------------------------------------
+
+# Leave empty if your repository is called <username>.github.io
+# or if you use a custom domain. Set to "/<repo-name>" otherwise.
+baseurl: ""
+
+markdown: kramdown
+permalink: pretty
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

@@ -1,0 +1,38 @@
+# One entry per publication. They are grouped by year automatically
+# (newest year first); within a year they keep the order written here.
+#
+# Your name is bolded automatically: see author_names in _config.yml.
+# links: any label works, e.g. pdf, code, bib, slides, video.
+# Put PDFs in the files/ folder and link them as /files/name.pdf
+
+- title: "Title of the most recent paper goes here."
+  authors: "Your Name, A. Coauthor, B. Coauthor"
+  venue: "Venue or Journal 2026"
+  year: 2026
+  links:
+    - label: "pdf"
+      url: "#"
+    - label: "code"
+      url: "#"
+    - label: "bib"
+      url: "#"
+
+- title: "Another paper title from the same year."
+  authors: "C. Coauthor, Your Name"
+  venue: "Workshop at Conference 2026"
+  year: 2026
+  links:
+    - label: "pdf"
+      url: "#"
+    - label: "bib"
+      url: "#"
+
+- title: "An earlier paper title."
+  authors: "Your Name, D. Coauthor"
+  venue: "Journal Name, vol. 12, 2025"
+  year: 2025
+  links:
+    - label: "pdf"
+      url: "#"
+    - label: "bib"
+      url: "#"
