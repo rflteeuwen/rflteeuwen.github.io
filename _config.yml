@@ -2,31 +2,36 @@
 #  Site settings — edit these first
 # ------------------------------------------------------------------
 
-name: "Your Name"
-position: "[Position], [Department], [University]"
-description: "Personal website of Your Name, researcher in [field]."
+name: "Roos Teeuwen"
+position: "Postdoctoral researcher, Urban Analytics lab, TU Delft"
+description: "Personal website of Roos Teeuwen, urban analytics researcher."
 
 # How your name is written in author lists. Every exact match in
 # _data/publications.yml is shown in bold. Add more spellings if needed.
 author_names:
-  - "Your Name"
-  - "Y. Name"
+  - "Roos Teeuwen"
+  - "R. Teeuwen"
+  - "R.F.L. Teeuwen"
+  - "R. F. L. Teeuwen"
+  - "RFL Teeuwen"
 
 # Profile links shown on the About page. Remove any you don't need.
 links:
   - label: "Email"
-    url: "mailto:you@example.com"
-  - label: "Scholar"
-    url: "https://scholar.google.com/citations?user=XXXX"
+    url: "r.f.l.teeuwen-1@tudelft.nl"
+  - label: "LinkedIn"
+    url: "https://www.linkedin.com/in/roosteeuwen/"
   - label: "GitHub"
-    url: "https://github.com/your-username"
+    url: "https://github.com/rflteeuwen/"
+  - label: "ORCID"
+    url: "https://orcid.org/0000-0002-1886-0258"
   - label: "CV"
     url: "/files/cv.pdf"
 
 # Portrait shown on the About page. Put your photo in assets/img/ and
 # change this to e.g. "/assets/img/portrait.jpg". Any shape works; it is
 # cropped to a circle automatically.
-portrait: "/assets/img/portrait.svg"
+portrait: "/assets/img/portrait.jpg"
 
 # ------------------------------------------------------------------
 #  Technical settings — usually no need to change
