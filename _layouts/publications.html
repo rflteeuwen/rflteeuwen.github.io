@@ -4,29 +4,13 @@ layout: default
 <section class="publications">
   <h1>{{ page.title }}</h1>
   {{ content }}
-  {%- assign groups = site.data.publications | group_by: "year" | sort: "name" | reverse %}
-  {%- for g in groups %}
-  <div class="year-group">
-    <h2 class="year mono">{{ g.name }}</h2>
-    <div class="pubs">
-      {%- for pub in g.items %}
-      {%- assign authors = pub.authors %}
-      {%- for n in site.author_names %}
-        {%- capture bold %}<strong>{{ n }}</strong>{% endcapture %}
-        {%- assign authors = authors | replace: n, bold %}
-      {%- endfor %}
-      <p class="pub">
-        <span class="pub-title">{{ pub.title }}</span><br>
-        <span class="pub-authors">{{ authors }}</span><br>
-        <em class="pub-venue">{{ pub.venue }}</em>
-        {%- if pub.links %}
-        <span class="links mono">
-          {%- for l in pub.links %} <a href="{% include url.html url=l.url %}">[{{ l.label }}]</a>{% endfor -%}
-        </span>
-        {%- endif %}
-      </p>
-      {%- endfor %}
-    </div>
-  </div>
-  {%- endfor %}
+  {%- assign papers = site.data.publications | where_exp: "p", "p.type != 'thesis'" %}
+  {%- assign theses = site.data.publications | where: "type", "thesis" %}
+
+  {% include pub-list.html pubs=papers %}
+
+  {%- if theses.size > 0 %}
+  <h2 class="pub-section">Theses</h2>
+  {% include pub-list.html pubs=theses %}
+  {%- endif %}
 </section>
