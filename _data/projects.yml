@@ -5,38 +5,66 @@
 # tags:   optional list of short topic labels.
 # links:  optional list of label + url pairs.
 
-- title: "Project title one"
-  image: "/assets/img/projects/placeholder.svg"
+- title: "FlowSense"
+  image: "/assets/img/projects/flowsense.png"
   description: >-
-    Two or three sentences on what the project asks, how you approach it,
-    and what came out of it so far.
-  tags: ["Topic"]
+    Estimating vehicle flows at every single street in an entire city or 
+    region using sparse mobile phone geolocation data
+  tags: ["data", "mobility"]
   links:
     - label: "Paper"
-      url: "#"
-    - label: "Code"
-      url: "#"
-    - label: "Demo"
-      url: "#"
+      url: "https://research.chalmers.se/en/publication/549663"
+    - label: "Description"
+      url: "https://research.chalmers.se/en/project/11639"
 
-- title: "Project title two"
-  image: "/assets/img/projects/placeholder.svg"
+- title: "Sustainable accessibility"
+  image: "/assets/img/projects/sustainableaccess.png"
   description: >-
-    A short description of the second project. Keep each one to the same
-    length so the list reads evenly.
-  tags: ["Topic"]
+    Mapping access to sport and outdoors facilities via sustainable 
+    travel models in Sweden
+  tags: ["accessibility", "sustainability"]
   links:
     - label: "Paper"
-      url: "#"
-    - label: "Code"
-      url: "#"
+      url: "https://doi.org/10.17605/OSF.IO/ABYQH"
+    - label: "Interactive map"
+      url: "https://stadsbyggnad.ace.chalmers.se/accessibility-index/"
 
-- title: "Project title three"
-  image: "/assets/img/projects/placeholder.svg"
+- title: "Children's access to urban greenspace"
+  image: "/assets/img/projects/phdthesis.jpg"
   description: >-
-    A short description of the third project, with a link to wherever
-    people can learn more.
-  tags: ["Topic"]
+    The factors that determine children's access to urban greenspace,
+    and how we can measure them
+  tags: ["accessibility", "children", "greenspace"]
   links:
-    - label: "Project page"
-      url: "#"
+    - label: "Paper factors"
+      url: "https://doi.org/10.1080/23748834.2024.2387931"
+    - label: "Paper settings"
+      url: "https://doi.org/10.1016/j.compenvurbsys.2022.101912"
+    - label: "Paper unsupervised access"
+      url: "https://doi.org/10.5281/zenodo.10949400"
+    - label: "PhD thesis"
+      url: "https://doi.org/10.4233/uuid:b63f6779-cc98-40d0-9775-2af0054233e9"
+
+- title: "Crowdsourcing environmental perceptions"
+  image: "/assets/img/projects/crowdsourcing.png"
+  description: >-
+    Understanding people's visual perceptions of (green) public space
+    through crowdsourcing
+  tags: ["greenspace", "intended use", "data"]
+  links:
+    - label: "Paper greenness"
+      url: "https://doi.org/10.1016/j.landurbplan.2024.105009"
+    - label: "Paper intended use"
+      url: "https://doi.org/10.1007/s43762-024-00126-0"
+
+- title: "Social distancing dashboard"
+  image: "/assets/img/projects/socialdistancing.png"
+  description: >-
+    Mapping sidewalk space in the context of the Covid-19 pandemic
+    across eight cities in the Netherlands
+  tags: ["infrastructure", "data"]
+  links:
+    - label: "Paper"
+      url: "https://doi.org/10.1177/00420980211042824"
+    - label: "Interactive map"
+      url: "https://doi.org/10.1177/00420980211042824"
