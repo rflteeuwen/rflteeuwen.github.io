@@ -96,3 +96,12 @@
   links:
     - label: "doi"
       url: "https://doi.org/10.4233/uuid:b63f6779-cc98-40d0-9775-2af0054233e9"
+
+- title: "A spatio-temporal method for impact assessment"
+  authors: "R. Teeuwen"
+  venue: "Master's thesis, Delft University of Technology"
+  year: 2018
+  type: thesis
+  links:
+    - label: "doi"
+      url: "http://resolver.tudelft.nl/uuid:de3758b4-ff71-4bbb-bef7-0ae06b6f6c23"
