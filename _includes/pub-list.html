@@ -1,0 +1,26 @@
+{%- comment -%} Renders a list of publications grouped by year (newest first). {%- endcomment -%}
+{%- assign groups = include.pubs | group_by: "year" | sort: "name" | reverse %}
+{%- for g in groups %}
+<div class="year-group">
+  <h3 class="year mono">{{ g.name }}</h3>
+  <div class="pubs">
+    {%- for pub in g.items %}
+    {%- assign authors = pub.authors %}
+    {%- for n in site.author_names %}
+      {%- capture bold %}<strong>{{ n }}</strong>{% endcapture %}
+      {%- assign authors = authors | replace: n, bold %}
+    {%- endfor %}
+    <p class="pub">
+      <span class="pub-title">{{ pub.title }}</span><br>
+      <span class="pub-authors">{{ authors }}</span><br>
+      <em class="pub-venue">{{ pub.venue }}</em>
+      {%- if pub.links %}
+      <span class="links mono">
+        {%- for l in pub.links %} <a href="{% include url.html url=l.url %}">[{{ l.label }}]</a>{% endfor -%}
+      </span>
+      {%- endif %}
+    </p>
+    {%- endfor %}
+  </div>
+</div>
+{%- endfor %}
