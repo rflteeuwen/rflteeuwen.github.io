@@ -146,6 +146,7 @@ h1 { margin: 0; font-size: 34px; font-weight: 600; line-height: 1.15; letter-spa
 .publications { display: flex; flex-direction: column; gap: 32px; }
 .year-group { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 16px; }
 .year { margin: 0; font-size: 15px; font-weight: 500; color: var(--accent); line-height: 1.65; letter-spacing: 0; }
+.pub-section { margin: 24px 0 0; font-size: 24px; font-weight: 600; line-height: 1.2; }
 .pubs { display: flex; flex-direction: column; gap: 18px; }
 .pub { margin: 0; }
 .pub-title { font-weight: 600; }
