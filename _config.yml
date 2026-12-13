@@ -25,8 +25,8 @@ links:
     url: "https://github.com/rflteeuwen/"
   - label: "ORCID"
     url: "https://orcid.org/0000-0002-1886-0258"
-  - label: "CV"
-    url: "/files/cv.pdf"
+  # - label: "CV"
+  #   url: "/files/cv.pdf"
 
 # Portrait shown on the About page. Put your photo in assets/img/ and
 # change this to e.g. "/assets/img/portrait.jpg". Any shape works; it is
