@@ -12,6 +12,9 @@
     {%- endfor %}
     <p class="pub">
       <span class="pub-title">{{ pub.title }}</span><br>
+      {%- if pub.note %}
+      <span class="pub-note">{{ pub.note }}</span><br>
+      {%- endif %}
       <span class="pub-authors">{{ authors }}</span><br>
       <em class="pub-venue">{{ pub.venue }}</em>
       {%- if pub.links %}
