@@ -18,7 +18,7 @@ author_names:
 # Profile links shown on the About page. Remove any you don't need.
 links:
   - label: "Email"
-    url: "r.f.l.teeuwen-1@tudelft.nl"
+    url: "mailto:r.f.l.teeuwen-1@tudelft.nl"
   - label: "LinkedIn"
     url: "https://www.linkedin.com/in/roosteeuwen/"
   - label: "GitHub"
