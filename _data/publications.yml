@@ -4,7 +4,11 @@
 # Your name is bolded automatically: see author_names in _config.yml.
 # links: any label works, e.g. doi, pdf, code, bib, slides, video.
 # Put PDFs in the files/ folder and link them as /files/name.pdf
-# type: thesis  -> listed under "Theses" instead of the main list.
+# type: which section the entry goes in (leave it out for the main list):
+#   thesis -> Theses
+#   other  -> Other publications
+#   talk   -> Presentations and workshops
+# note: optional extra line under the title (e.g. an English translation).
 
 - title: "Estimating traffic flows from vehicle trajectories based on sparse mobile phone geolocation data"
   authors: "R. Teeuwen, J. Gil"
@@ -105,3 +109,81 @@
   links:
     - label: "doi"
       url: "http://resolver.tudelft.nl/uuid:de3758b4-ff71-4bbb-bef7-0ae06b6f6c23"
+
+# ---------- Other publications ----------
+# note: optional extra line under the title, e.g. an English translation.
+
+- title: "Kinderen in de openbare ruimte. Urban Analytics Lab biedt inzicht in knelpunten leefomgeving"
+  note: "Children in public space. The Urban Analytics Lab provides insight into bottlenecks in the living environment"
+  authors: "R. Teeuwen, V. Milias, A. Psyllidis"
+  venue: "Onze Jeugd (Our Youth), November 2023 issue"
+  year: 2023
+  type: other
+
+- title: "How to map the accessibility of urban greenspaces"
+  authors: "R. Teeuwen, A. Psyllidis"
+  venue: "TU Delft website, May 2023"
+  year: 2023
+  type: other
+  links:
+    - label: "link"
+      url: "https://www.tudelft.nl/en/2023/io/may/how-to-map-the-accessibility-of-urban-green-spaces"
+
+- title: "Equal-Life team: Improving child exposome and quality of life"
+  authors: "C. Giehl, R. Teeuwen, S. Jansen, V. Milias"
+  venue: "Open Access Government, October 2022"
+  year: 2022
+  type: other
+  links:
+    - label: "doi"
+      url: "https://doi.org/10.56367/OAG-036-10295"
+
+# ---------- Presentations and workshops ----------
+
+- title: "Assessing universal access to urban greenspaces: what indicators should be used when?"
+  authors: "R. Teeuwen, V. Milias, A. Psyllidis"
+  venue: "Presentation, WHO European Healthy Cities Network Annual Conference 2023 · Utrecht, the Netherlands, 22 November 2023"
+  year: 2023
+  type: talk
+
+- title: "Greenspaces and noise in the context of the Equal-Life project"
+  authors: "R. Teeuwen, M. Dohmen"
+  venue: "Presentation, EuroCities working group Noise · Online, 19 October 2023"
+  year: 2023
+  type: talk
+
+- title: "Modelling accessibility in an exposome: what to use when?"
+  authors: "V. Milias, R. Teeuwen, A. Psyllidis"
+  venue: "Workshop, Equal-Life Stakeholder Forum · Helsinki, Finland, 7 September 2023"
+  year: 2023
+  type: talk
+
+- title: "Co-designing a network-based accessibility metric for children’s exposure to play space"
+  authors: "R. Teeuwen"
+  venue: "Presentation, EHEN 2023 Conference · Leuven, Belgium, 31 May 2023"
+  year: 2023
+  type: talk
+
+- title: "Digital tools for urban analytics"
+  authors: "V. Milias, R. Teeuwen"
+  venue: "Demonstration, Rijksprogramma voor Duurzaam Digitale Informatiehuishouding (Dutch Programme for Sustainable Digital Information Management) · Online, 25 May 2023"
+  year: 2023
+  type: talk
+
+- title: "Co-designing computational metrics for urban health: The case of children’s access to play space"
+  authors: "R. Teeuwen, A. Psyllidis"
+  venue: "Poster, ICT Open 2023 · Utrecht, the Netherlands, 20 April 2023"
+  year: 2023
+  type: talk
+
+- title: "Evaluating children’s access to public outdoor play space"
+  authors: "R. Teeuwen, A. Psyllidis"
+  venue: "Workshop, Equal-Life Stakeholder Forum · Milan, Italy, 17 November 2022"
+  year: 2022
+  type: talk
+
+- title: "Measuring urban greenspace accessibility from mobile settings"
+  authors: "R. Teeuwen"
+  venue: "Presentation, EHEN 2022 Conference · Barcelona, Spain, 24 May 2022"
+  year: 2022
+  type: talk
