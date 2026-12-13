@@ -1,16 +1,31 @@
 ---
 layout: default
 ---
+{%- comment -%}
+  Entries without a "type" go in the main list. The extra sections below
+  are shown in this order, each only if it has at least one entry.
+{%- endcomment -%}
 <section class="publications">
   <h1>{{ page.title }}</h1>
   {{ content }}
-  {%- assign papers = site.data.publications | where_exp: "p", "p.type != 'thesis'" %}
-  {%- assign theses = site.data.publications | where: "type", "thesis" %}
-
+  {%- assign papers = site.data.publications | where_exp: "p", "p.type == nil" %}
   {% include pub-list.html pubs=papers %}
 
+  {%- assign theses = site.data.publications | where: "type", "thesis" %}
   {%- if theses.size > 0 %}
   <h2 class="pub-section">Theses</h2>
   {% include pub-list.html pubs=theses %}
+  {%- endif %}
+
+  {%- assign other = site.data.publications | where: "type", "other" %}
+  {%- if other.size > 0 %}
+  <h2 class="pub-section">Other publications</h2>
+  {% include pub-list.html pubs=other %}
+  {%- endif %}
+
+  {%- assign talks = site.data.publications | where: "type", "talk" %}
+  {%- if talks.size > 0 %}
+  <h2 class="pub-section">Presentations and workshops</h2>
+  {% include pub-list.html pubs=talks %}
   {%- endif %}
 </section>
