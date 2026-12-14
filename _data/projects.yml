@@ -36,11 +36,11 @@
     and how we can measure them
   tags: ["accessibility", "children", "greenspace"]
   links:
-    - label: "Paper factors"
+    - label: "Paper: factors"
       url: "https://doi.org/10.1080/23748834.2024.2387931"
-    - label: "Paper settings"
+    - label: "Paper: settings"
       url: "https://doi.org/10.1016/j.compenvurbsys.2022.101912"
-    - label: "Paper unsupervised access"
+    - label: "Paper: unsupervised"
       url: "https://doi.org/10.5281/zenodo.10949400"
     - label: "PhD thesis"
       url: "https://doi.org/10.4233/uuid:b63f6779-cc98-40d0-9775-2af0054233e9"
@@ -52,9 +52,9 @@
     through crowdsourcing
   tags: ["greenspace", "intended use", "data"]
   links:
-    - label: "Paper greenness"
+    - label: "Paper: greenness"
       url: "https://doi.org/10.1016/j.landurbplan.2024.105009"
-    - label: "Paper intended use"
+    - label: "Paper: use"
       url: "https://doi.org/10.1007/s43762-024-00126-0"
 
 - title: "Social distancing dashboard"
@@ -67,4 +67,4 @@
     - label: "Paper"
       url: "https://doi.org/10.1177/00420980211042824"
     - label: "Interactive map"
-      url: "https://doi.org/10.1177/00420980211042824"
+      url: "https://covid19.social-glass.tudelft.nl/"
